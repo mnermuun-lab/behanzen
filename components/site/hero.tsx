@@ -36,10 +36,11 @@ export function Hero() {
         <div className="flex justify-center lg:justify-end">
           <div className="relative aspect-square w-64 overflow-hidden rounded-3xl bg-card shadow-sm ring-1 ring-gold/60 sm:w-80 lg:w-96">
             <Image
-              src="/images/logo-emblem.png"
+              src="/images/bekhanze-logo.svg"
               alt={t.hero.imageAlt}
               fill
               priority
+              unoptimized
               sizes="(min-width: 1024px) 384px, (min-width: 640px) 320px, 256px"
               className="object-contain p-6 mix-blend-multiply"
             />

@@ -23,7 +23,14 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-2.5">
             <span className="flex h-12 shrink-0 items-center rounded-lg bg-card px-2">
-              <Image src="/images/logo-mark.png" alt="" width={380} height={520} className="h-10 w-auto" />
+              <Image
+                src="/images/bekhanze-mark.svg"
+                alt=""
+                width={400}
+                height={530}
+                unoptimized
+                className="h-10 w-auto"
+              />
             </span>
             <div className="leading-tight">
               <p className="text-lg font-semibold">{t.brand.name}</p>

@@ -63,10 +63,11 @@ export function Header() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6">
           <a href="#top" className="flex min-h-11 items-center gap-2.5" onClick={() => setOpen(false)}>
             <Image
-              src="/images/logo-mark.png"
+              src="/images/bekhanze-mark.svg"
               alt=""
-              width={380}
-              height={520}
+              width={400}
+              height={530}
+              unoptimized
               className="h-11 w-auto mix-blend-multiply"
             />
             <span className="flex flex-col leading-tight">
