@@ -34,14 +34,14 @@ export function Hero() {
           </div>
         </div>
         <div className="flex justify-center lg:justify-end">
-          <div className="relative aspect-square w-64 overflow-hidden rounded-full border-4 border-card shadow-sm ring-1 ring-gold/60 sm:w-80 lg:w-96">
+          <div className="relative aspect-square w-64 overflow-hidden rounded-3xl bg-card shadow-sm ring-1 ring-gold/60 sm:w-80 lg:w-96">
             <Image
-              src="/images/bekhanze-logo.png"
+              src="/images/logo-emblem.png"
               alt={t.hero.imageAlt}
               fill
               priority
               sizes="(min-width: 1024px) 384px, (min-width: 640px) 320px, 256px"
-              className="scale-110 object-cover"
+              className="object-contain p-6 mix-blend-multiply"
             />
           </div>
         </div>

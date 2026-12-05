@@ -1,10 +1,11 @@
 'use client'
 
+import Image from 'next/image'
 import { Phone } from 'lucide-react'
 import { useLanguage } from '@/components/language-provider'
 import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/translations'
 import { services } from '@/lib/content'
-import { GoldRule, LeafMark } from './section-heading'
+import { GoldRule } from './section-heading'
 
 export function Footer() {
   const { t, locale } = useLanguage()
@@ -21,7 +22,9 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-[1.5fr_1fr_1fr] md:px-6">
         <div>
           <div className="flex items-center gap-2.5">
-            <LeafMark className="size-6" />
+            <span className="flex h-12 shrink-0 items-center rounded-lg bg-card px-2">
+              <Image src="/images/logo-mark.png" alt="" width={380} height={520} className="h-10 w-auto" />
+            </span>
             <div className="leading-tight">
               <p className="text-lg font-semibold">{t.brand.name}</p>
               <p className="text-xs text-white/70">{t.brand.subtitle}</p>

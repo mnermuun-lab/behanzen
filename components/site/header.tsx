@@ -1,10 +1,11 @@
 'use client'
 
 import { useState } from 'react'
+import Image from 'next/image'
 import { Menu, Phone, X } from 'lucide-react'
 import { useLanguage } from '@/components/language-provider'
 import { PHONE_DISPLAY, PHONE_TEL, type Locale } from '@/lib/translations'
-import { LeafMark, buttonPrimary } from './section-heading'
+import { buttonPrimary } from './section-heading'
 import { cn } from '@/lib/utils'
 
 const LOCALES: { code: Locale; label: string; full: string }[] = [
@@ -61,7 +62,13 @@ export function Header() {
       <header className="sticky top-0 z-40 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/85">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6">
           <a href="#top" className="flex min-h-11 items-center gap-2.5" onClick={() => setOpen(false)}>
-            <LeafMark className="size-6" />
+            <Image
+              src="/images/logo-mark.png"
+              alt=""
+              width={380}
+              height={520}
+              className="h-11 w-auto mix-blend-multiply"
+            />
             <span className="flex flex-col leading-tight">
               <span className="text-lg font-semibold text-heading">{t.brand.name}</span>
               <span className="text-xs text-muted-foreground">{t.brand.subtitle}</span>
