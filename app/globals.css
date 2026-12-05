@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-heading: var(--heading);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-gold: var(--gold);
+  --color-sage: var(--sage);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-destructive: var(--destructive);
+  --color-ring: var(--ring);
+}
+
+:root {
+  color-scheme: light;
+  --background: #fffdf6;
+  --foreground: #1d2a22;
+  --muted-foreground: #58655c;
+  --heading: #14502b;
+  --primary: #1b6b3a;
+  --primary-hover: #14502b;
+  --primary-foreground: #ffffff;
+  --gold: #c9a24a;
+  --sage: #f2f5e8;
+  --border: #e4dcc2;
+  --card: #ffffff;
+  --destructive: #b42318;
+  --ring: #1b6b3a;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.25rem;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  section[tabindex='-1']:focus {
+    outline: none;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
