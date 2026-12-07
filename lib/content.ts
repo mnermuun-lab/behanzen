@@ -1,10 +1,10 @@
-import { Activity, Bone, Flower2, Hand, HeartPulse, type LucideIcon } from 'lucide-react'
+import { Apple, Hand, Leaf, Shirt, Stethoscope, Zap, type LucideIcon } from 'lucide-react'
 import type { Locale } from './translations'
 
 /*
  * Edit this file to add, remove or reorder services and doctors.
- * Each entry appears automatically in the Treatments section, the booking
- * form's service list, the footer, and the Doctors section.
+ * Each entry appears automatically in the Treatments section, the footer,
+ * and the Doctors section.
  *
  * Text is written once per language: { mn: '...', en: '...' }.
  * Service icons come from https://lucide.dev/icons — import one above and use it.
@@ -27,48 +27,57 @@ export type Doctor = {
 
 export const services: Service[] = [
   {
-    id: 'pulse',
-    icon: HeartPulse,
-    title: { mn: 'Уламжлалт судас оношилгоо', en: 'Traditional pulse diagnosis' },
+    id: 'diagnosis',
+    icon: Stethoscope,
+    title: { mn: 'Уламжлалт үзлэг, оношилгоо', en: 'Traditional examination & diagnosis' },
     description: {
-      mn: 'Судасны хэмээр дотор эрхтний байдлыг оношилно.',
-      en: 'Assessing the internal organs through the rhythm of the pulse.',
+      mn: 'Бүтэн биеийн үзлэг, судас болон шээсний оношилгоогоор өвчний шалтгааныг тодорхойлно.',
+      en: 'A full-body examination with pulse and urine diagnosis to identify the cause of illness.',
     },
   },
   {
-    id: 'tan',
-    icon: Flower2,
-    title: { mn: 'Тан эмчилгээ', en: 'Herbal decoction (tan) therapy' },
+    id: 'herbal',
+    icon: Leaf,
+    title: { mn: 'Эм тан', en: 'Herbal remedies' },
     description: {
-      mn: 'Ургамлын гаралтай тан, эмээр биеийн тэнцвэрийг сэргээнэ.',
-      en: 'Plant-based decoctions and remedies to restore balance.',
+      mn: 'Өвчний халуун, хүйтний шинжид тохирсон тан, эмийг бэлтгэж өгнө.',
+      en: 'Herbal remedies (tan) prepared to match the hot or cold nature of your condition.',
     },
   },
   {
-    id: 'spine',
-    icon: Bone,
-    title: { mn: 'Аарцаг нурууны гажиг засал', en: 'Pelvic & spinal alignment' },
-    description: {
-      mn: 'Нуруу, аарцгийн гажгийг зөөлөн аргаар засна.',
-      en: 'Gently correcting misalignments of the spine and pelvis.',
-    },
-  },
-  {
-    id: 'massage',
+    id: 'therapy',
     icon: Hand,
-    title: { mn: 'Бүтэн биеийн бариа', en: 'Full-body massage' },
+    title: { mn: 'Уламжлалт засал', en: 'Traditional therapies' },
     description: {
-      mn: 'Булчин суллаж, цусны эргэлтийг сайжруулна.',
-      en: 'Releasing muscle tension and improving circulation.',
+      mn: 'Зүү, бариа, бунд, хануур, шивүүр засал — оношид тохирсон аргыг сонгоно.',
+      en: 'Acupuncture (zuu), manual therapy (bariya), cupping (bund), hanuur and shivuur therapies, selected to match your diagnosis.',
     },
   },
   {
-    id: 'physio',
-    icon: Activity,
-    title: { mn: 'Физик эмчилгээ', en: 'Physical therapy' },
+    id: 'restorative',
+    icon: Zap,
+    title: { mn: 'Сэргээн засах эмчилгээ', en: 'Restorative therapy' },
     description: {
-      mn: 'Өвдөлт намдааж, үе мөчний хөдөлгөөнийг сэргээнэ.',
-      en: 'Easing pain and restoring joint mobility.',
+      mn: 'Хувь хүний онцлогт тохируулсан аппарат эмчилгээгээр биеийг сэргээнэ.',
+      en: 'Device-assisted treatments tailored to your individual needs.',
+    },
+  },
+  {
+    id: 'nutrition',
+    icon: Apple,
+    title: { mn: 'Идээ ундаа, хоол хүнс', en: 'Diet & nutrition' },
+    description: {
+      mn: 'Таны биед тохирсон хоол хүнс, ундааны зөвлөгөөг өгнө.',
+      en: 'Personalised food and drink recommendations for your body.',
+    },
+  },
+  {
+    id: 'lifestyle',
+    icon: Shirt,
+    title: { mn: 'Хувцаслалт, хэв маяг', en: 'Seasonal dress & lifestyle' },
+    description: {
+      mn: 'Улирлын онцлогт тохирсон хувцаслалт, ажил амьдралын хэв маягийн зөвлөгөө.',
+      en: 'Clothing advice for each season, plus guidance on your daily work and routine.',
     },
   },
 ]
@@ -76,17 +85,17 @@ export const services: Service[] = [
 export const doctors: Doctor[] = [
   {
     name: { mn: 'Б. Энхтуяа', en: 'B. Enkhtuya' },
-    specialty: { mn: 'Судас оношилгоо, тан эмчилгээ', en: 'Pulse diagnosis, herbal therapy' },
+    specialty: { mn: 'Уламжлалт үзлэг, оношилгоо, эм тан', en: 'Examination, diagnosis, herbal remedies' },
     yearsOfExperience: 18,
   },
   {
     name: { mn: 'Д. Ганбаатар', en: 'D. Ganbaatar' },
-    specialty: { mn: 'Аарцаг нурууны гажиг засал', en: 'Pelvic & spinal alignment' },
+    specialty: { mn: 'Уламжлалт засал', en: 'Traditional therapies' },
     yearsOfExperience: 12,
   },
   {
     name: { mn: 'Ө. Сарангэрэл', en: 'U. Sarangerel' },
-    specialty: { mn: 'Бариа, физик эмчилгээ', en: 'Massage, physical therapy' },
+    specialty: { mn: 'Сэргээн засах эмчилгээ', en: 'Restorative therapy' },
     yearsOfExperience: 9,
   },
 ]

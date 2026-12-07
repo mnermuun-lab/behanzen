@@ -45,21 +45,8 @@ type Dictionary = {
     eyebrow: string
     title: string
     intro: string
-    name: string
-    namePlaceholder: string
-    phone: string
-    phonePlaceholder: string
-    service: string
-    servicePlaceholder: string
-    date: string
-    notes: string
-    notesPlaceholder: string
-    optional: string
-    submit: string
-    errors: { name: string; phone: string; service: string; date: string }
-    successTitle: string
-    successBody: string
-    again: string
+    callLabel: string
+    callNote: string
   }
   contact: {
     eyebrow: string
@@ -100,13 +87,13 @@ export const translations: Record<Locale, Dictionary> = {
     hero: {
       title: 'Уламжлалт анагаах ухааны эмнэлэг',
       subtitle:
-        'Уламжлалт судас оношилгоо, тан эмчилгээ, аарцаг нурууны гажиг засал, бүтэн биеийн бариа болон физик эмчилгээ.',
+        'Бүтэн биеийн үзлэг, судас болон шээсний оношилгоонд тулгуурлан эм тан, засал болон сэргээн засах эмчилгээг хийнэ.',
       imageAlt: 'Бэханзэ эмнэлгийн лого — мэлрэг цэцгийн хэлхээтэй Ом тэмдэг',
     },
     quick: {
       label: 'Түргэн холбоос',
       items: [
-        { title: 'Цаг захиалах', text: 'Өөрт тохирох өдрөө сонгоод цаг аваарай.', href: '#booking' },
+        { title: 'Цаг захиалах', text: 'Утсаар холбогдож цаг захиална уу.', href: '#booking' },
         { title: 'Эмч хайх', text: 'Манай туршлагатай эмч нартай танилцана уу.', href: '#doctors' },
         { title: 'Байршил, цаг', text: 'Хаяг, ажлын цагийн хуваарь.', href: '#contact' },
       ],
@@ -114,18 +101,18 @@ export const translations: Record<Locale, Dictionary> = {
     about: {
       eyebrow: 'Бидний тухай',
       title: 'Зөв оношилгоо, зөв эмчилгээ',
-      body: 'Бэханзэ эмнэлэг нь Монголын уламжлалт анагаах ухааны олон зуун жилийн туршлагад тулгуурлан, хүн бүрийн биеийн онцлогт тохирсон оношилгоо, эмчилгээг тайван, найдвартай орчинд үзүүлдэг. Бид өвчний шалтгааныг олж, бие махбодын тэнцвэрийг сэргээхэд анхаардаг.',
+      body: 'Бэханзэ эмнэлэг нь Монголын уламжлалт анагаах ухааны олон зуун жилийн туршлагад тулгуурлан, хүн бүрт тохирсон эмчилгээг тайван, найдвартай орчинд үзүүлдэг. Үзлэг бүр бүтэн биеийн үзлэг, судас болон шээсний оношилгоогоор эхэлж, өвчний шалтгаан, халуун хүйтний шинжийг тодорхойлно.',
       imageAlt: 'Ургамлын эмийн сав, тав тухтай эмчилгээний ортой эмнэлгийн өрөө',
       highlights: [
-        { title: 'Судас оношилгоо', text: 'Судасны хэмээр биеийн байдлыг нарийн тодорхойлно.' },
-        { title: 'Бариа засал', text: 'Яс, үе, булчингийн тэнцвэрийг гараар засна.' },
-        { title: 'Физик эмчилгээ', text: 'Өвдөлт намдааж, хөдөлгөөнийг сэргээнэ.' },
+        { title: 'Уламжлалт үзлэг', text: 'Бүтэн биеийн үзлэг, судас болон шээсний оношилгоо.' },
+        { title: 'Эм тан ба засал', text: 'Халуун, хүйтний шинжид тохирсон эм тан, зүү, бариа засал.' },
+        { title: 'Хэв маяг, зөвлөгөө', text: 'Хоол идээ ундаа, хувцаслалт, ажил амьдралын зөвлөгөө.' },
       ],
     },
     services: {
       eyebrow: 'Эмчилгээ',
       title: 'Манай үйлчилгээ',
-      intro: 'Уламжлалт арга, орчин үеийн тусламжийг хослуулсан эмчилгээ.',
+      intro: 'Уламжлалт арга, сэргээн засах эмчилгээг хувь хүнд тохируулан хийнэ.',
     },
     doctors: {
       eyebrow: 'Эмч нар',
@@ -135,28 +122,10 @@ export const translations: Record<Locale, Dictionary> = {
     },
     booking: {
       eyebrow: 'Цаг захиалах',
-      title: 'Цаг захиалга',
-      intro: 'Мэдээллээ үлдээгээрэй. Бид тантай утсаар холбогдож цагийг баталгаажуулна.',
-      name: 'Нэр',
-      namePlaceholder: 'Таны нэр',
-      phone: 'Утасны дугаар',
-      phonePlaceholder: '8 оронтой дугаар',
-      service: 'Үйлчилгээ',
-      servicePlaceholder: 'Үйлчилгээ сонгоно уу',
-      date: 'Огноо',
-      notes: 'Нэмэлт тайлбар',
-      notesPlaceholder: 'Таны зовиур, асуулт…',
-      optional: 'заавал биш',
-      submit: 'Цаг захиалах',
-      errors: {
-        name: 'Нэрээ дор хаяж 2 тэмдэгтээр оруулна уу.',
-        phone: 'Утасны дугаар яг 8 оронтой тоо байх ёстой.',
-        service: 'Үйлчилгээгээ сонгоно уу.',
-        date: 'Өнөөдөр эсвэл түүнээс хойшхи өдрийг сонгоно уу.',
-      },
-      successTitle: 'Баярлалаа!',
-      successBody: 'Таны захиалгыг хүлээн авлаа. Удахгүй залгана.',
-      again: 'Дахин захиалах',
+      title: 'Утсаар цаг захиална',
+      intro: 'Цаг захиалахдаа бидэнтэй утсаар холбогдоно уу. Манай ажилтан таны цагийг баталгаажуулна.',
+      callLabel: 'Залгах утас',
+      callNote: 'Ажлын цагт залгана уу.',
     },
     contact: {
       eyebrow: 'Холбоо барих',
@@ -199,13 +168,13 @@ export const translations: Record<Locale, Dictionary> = {
     hero: {
       title: 'Traditional Mongolian Medicine Hospital',
       subtitle:
-        'Traditional pulse diagnosis, herbal decoction therapy, pelvic and spinal alignment, full-body massage and physical therapy.',
+        'Full-body examination and pulse and urine diagnosis, followed by herbal remedies and traditional and restorative therapies.',
       imageAlt: 'Bekhanze Hospital logo — an Om symbol framed by a jasmine flower wreath',
     },
     quick: {
       label: 'Quick links',
       items: [
-        { title: 'Book a visit', text: 'Choose a day that suits you and reserve a time.', href: '#booking' },
+        { title: 'Book a visit', text: 'Call us to reserve your appointment.', href: '#booking' },
         { title: 'Find a doctor', text: 'Meet our experienced practitioners.', href: '#doctors' },
         { title: 'Location & hours', text: 'Our address and opening hours.', href: '#contact' },
       ],
@@ -213,18 +182,18 @@ export const translations: Record<Locale, Dictionary> = {
     about: {
       eyebrow: 'About us',
       title: 'The right diagnosis, the right treatment',
-      body: 'Bekhanze Hospital draws on centuries of traditional Mongolian medicine to offer diagnosis and treatment tailored to each person, in a calm and trustworthy setting. We focus on finding the root cause of illness and restoring the body’s natural balance.',
+      body: 'Bekhanze Hospital draws on centuries of traditional Mongolian medicine to offer treatment tailored to each person, in a calm and trustworthy setting. Every visit begins with a full-body examination and pulse and urine diagnosis, to identify the cause of illness and whether it is hot or cold in nature.',
       imageAlt: 'A calm clinic room with herbal medicine jars and a treatment bed',
       highlights: [
-        { title: 'Pulse diagnosis', text: 'Reading the pulse to understand your overall health.' },
-        { title: 'Manual therapy', text: 'Hands-on realignment of bones, joints and muscles.' },
-        { title: 'Physical therapy', text: 'Relieving pain and restoring movement.' },
+        { title: 'Traditional examination', text: 'Full-body examination with pulse and urine diagnosis.' },
+        { title: 'Herbal remedies & therapy', text: 'Remedies and treatments matched to the nature of your illness.' },
+        { title: 'Lifestyle guidance', text: 'Advice on diet, seasonal clothing and daily routine.' },
       ],
     },
     services: {
       eyebrow: 'Treatments',
       title: 'Our services',
-      intro: 'Care that combines traditional methods with modern support.',
+      intro: 'Traditional methods and restorative therapy, tailored to each person.',
     },
     doctors: {
       eyebrow: 'Doctors',
@@ -234,28 +203,10 @@ export const translations: Record<Locale, Dictionary> = {
     },
     booking: {
       eyebrow: 'Book a visit',
-      title: 'Request an appointment',
-      intro: 'Leave your details and we will call you to confirm your appointment.',
-      name: 'Name',
-      namePlaceholder: 'Your name',
-      phone: 'Phone number',
-      phonePlaceholder: '8-digit number',
-      service: 'Service',
-      servicePlaceholder: 'Select a service',
-      date: 'Date',
-      notes: 'Additional notes',
-      notesPlaceholder: 'Your symptoms or questions…',
-      optional: 'optional',
-      submit: 'Book a visit',
-      errors: {
-        name: 'Please enter at least 2 characters.',
-        phone: 'Phone number must be exactly 8 digits.',
-        service: 'Please select a service.',
-        date: 'Please choose today or a later date.',
-      },
-      successTitle: 'Thank you!',
-      successBody: 'We have received your request. We will call you shortly.',
-      again: 'Book again',
+      title: 'Book by phone',
+      intro: 'To book an appointment, simply call us. Our staff will confirm your visit time.',
+      callLabel: 'Call us',
+      callNote: 'Please call during opening hours.',
     },
     contact: {
       eyebrow: 'Contact',
