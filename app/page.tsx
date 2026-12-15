@@ -20,7 +20,7 @@ export default function Page() {
         <QuickLinks />
         <About />
         <Services />
-        <Doctors />`1`
+        <Doctors />
         <BookingForm />
         <Contact />
       </main>
