@@ -131,7 +131,7 @@ export const translations: Record<Locale, Dictionary> = {
       eyebrow: 'Холбоо барих',
       title: 'Байршил, ажлын цаг',
       addressLabel: 'Хаяг',
-      address: 'Улаанбаатар хот, Сүхбаатар дүүрэг, 1-р хороо (жишээ хаяг)',
+      address: 'Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо Гурван Эрдэнэ төвийн 2 давхар',
       phoneLabel: 'Утас',
       hoursLabel: 'Ажлын цаг',
       hours: [
@@ -212,7 +212,7 @@ export const translations: Record<Locale, Dictionary> = {
       eyebrow: 'Contact',
       title: 'Location & hours',
       addressLabel: 'Address',
-      address: '1st khoroo, Sukhbaatar district, Ulaanbaatar (sample address)',
+      address: '2nd floor, Gurvan Erdene center, 1st khoroo, Sukhbaatar district, Ulaanbaatar',
       phoneLabel: 'Phone',
       hoursLabel: 'Opening hours',
       hours: [
