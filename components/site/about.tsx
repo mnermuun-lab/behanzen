@@ -1,11 +1,11 @@
 'use client'
 
 import Image from 'next/image'
-import { Activity, Hand, HeartPulse } from 'lucide-react'
+import { Apple, Hand, Stethoscope } from 'lucide-react'
 import { useLanguage } from '@/components/language-provider'
 import { SectionHeading } from './section-heading'
 
-const ICONS = [HeartPulse, Hand, Activity]
+const ICONS = [Stethoscope, Hand, Apple]
 
 export function About() {
   const { t } = useLanguage()

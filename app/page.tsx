@@ -6,7 +6,7 @@ import { QuickLinks } from '@/components/site/quick-links'
 import { About } from '@/components/site/about'
 import { Services } from '@/components/site/services'
 import { Doctors } from '@/components/site/doctors'
-import { BookingForm } from '@/components/site/booking-form'
+import { BookingCall } from '@/components/site/booking-call'
 import { Contact } from '@/components/site/contact'
 import { Footer } from '@/components/site/footer'
 
