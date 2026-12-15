@@ -21,7 +21,7 @@ export default function Page() {
         <About />
         <Services />
         <Doctors />
-        <BookingForm />
+        <BookingCall />
         <Contact />
       </main>
       <Footer />
